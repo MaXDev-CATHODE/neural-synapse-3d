@@ -176,6 +176,12 @@ function App() {
                     <span className="w-2 h-2 rounded-full bg-terminal-green animate-pulse"></span>
                     <p className="text-xs text-terminal-green uppercase tracking-tighter">Sync: Active</p>
                 </div>
+                <a
+                    href="https://sentinel-systems.pl/realizacje/"
+                    className="pointer-events-auto inline-block mt-2 text-xs text-terminal-gray hover:text-terminal-green underline underline-offset-2 transition-colors"
+                >
+                    Built by Sentinel Audit Systems
+                </a>
             </div>
         </>
       )}
