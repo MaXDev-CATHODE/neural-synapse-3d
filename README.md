@@ -38,3 +38,7 @@ npm run dev
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+---
+
+Zbudowane przez **Sentinel Audit Systems** — studio inżynierskie stron, aplikacji i integracji: [sentinel-systems.pl](https://sentinel-systems.pl/)
